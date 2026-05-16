@@ -1,0 +1,7 @@
+
+Date and Time : 15-05-2026 21:21:27
+pen  2  20.0
+book  2  100.0
+bag  1  500.0
+Total Bill = 620.0
+
